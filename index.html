@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Alan Turing — Criação & Enigma</title>
+
+  <!-- Fontes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Roboto+Slab:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="brand">
+      <div class="logo">AT</div>
+      <div>
+        <div class="title">Alan Turing</div>
+        <div class="subtitle">Enigma — Ciência & Cinema</div>
+      </div>
+    </div>
+
+    <!-- Botão hambúrguer -->
+    <button id="menu-btn" aria-label="Abrir menu">☰</button>
+
+    <nav id="main-nav">
+      <a href="#sobre">Sobre</a>
+      <a href="#filme">O Filme</a>
+      <a href="#linha">Linha do Tempo</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <span class="eyebrow">Biografia & Filme</span>
+        <h1>Alan Turing — Gênio que decifrou o enigma</h1>
+        <p class="lead">
+          Uma página em homenagem ao filme e à vida de Alan Turing: computação, código, coragem.
+        </p>
+
+        <div class="cta">
+          <a class="btn" href="#linha">Explorar Linha do Tempo</a>
+        </div>
+
+        <div class="code-wrapper">
+          <div class="card-code">
+            <div class="terminal-top">
+              <div class="dot r"></div><div class="dot y"></div><div class="dot g"></div>
+            </div>
+<pre>// enigma.js — simulação visual
+const chave = "ENIGMA";
+function decifrar(texto){
+  return texto.split("").reverse().join("");
+}
+console.log(decifrar("CHALLENGE"));
+</pre>
+          </div>
+        </div>
+      </div>
+
+      <!-- Imagem Alan Turing -->
+      <aside class="visual">
+        <img src="img/Alan-Turing.webp"
+             alt="Retrato de Alan Turing"
+             class="alan-img">
+      </aside>
+    </section>
+
+    <section id="sobre">
+      <div class="timeline" aria-labelledby="linhaTitulo">
+        <div class="event">
+          <h3>1912 — Nascimento</h3>
+          <p>Nascido em 23 de junho de 1912 — ideias que transformaram matemática em máquina.</p>
+        </div>
+        <div class="event">
+          <h3>1936 — Máquina de Turing</h3>
+          <p>Publica o artigo que define o modelo teórico da computação moderna.</p>
+        </div>
+        <div class="event">
+          <h3>1939–1945 — Bletchley Park</h3>
+          <p>Trabalha na criptoanálise e no esforço para decifrar mensagens da Enigma.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="filme" class="filme-section">
+      <div class="filme-text">
+        <h2>O Filme — Inspiração</h2>
+        <p>Um olhar dramático sobre a vida de Turing: descobertas, relações humanas e as consequências sociais de suas ideias.</p>
+        <ul>
+          <li>Atuação e narrativa</li>
+          <li>Computação vs. humanidade</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 SENAI — Página em homenagem a Alan Turing.</p>
+  </footer>
+
+  <script>
+    // Script simples para abrir/fechar menu no mobile
+    const btn = document.getElementById('menu-btn');
+    const nav = document.getElementById('main-nav');
+    btn.addEventListener('click', () => {
+      nav.classList.toggle('open');
+    });
+  </script>
+</body>
+</html>
